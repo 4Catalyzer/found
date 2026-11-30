@@ -80,6 +80,36 @@ describe('Matcher', () => {
       });
     });
 
+    it('should not match malformed URI-encoded params', () => {
+      const matcher = new Matcher([
+        {
+          path: 'users/:id',
+        },
+      ]);
+
+      expect(
+        matcher.match({
+          pathname: '/users/50%',
+        }),
+      ).toBeNull();
+    });
+
+    it('should decode valid URI-encoded params', () => {
+      const matcher = new Matcher([
+        {
+          path: 'users/:id',
+        },
+      ]);
+
+      expect(
+        matcher.match({
+          pathname: '/users/caf%C3%A9',
+        }),
+      ).toMatchObject({
+        params: { id: 'café' },
+      });
+    });
+
     it('should support param name collisions', () => {
       const matcher = new Matcher([
         {

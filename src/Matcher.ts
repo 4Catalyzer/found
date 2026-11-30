@@ -131,10 +131,18 @@ export default class Matcher {
     }
 
     const params: Params = {};
-    keys.forEach(({ name }, index) => {
+    for (const [index, { name }] of keys.entries()) {
       const value = match[index + 1];
-      params[name] = value && decodeURIComponent(value);
-    });
+      if (!value) {
+        continue;
+      }
+
+      try {
+        params[name] = decodeURIComponent(value);
+      } catch {
+        return null;
+      }
+    }
 
     return {
       params,
