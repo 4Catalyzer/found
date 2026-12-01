@@ -4339,7 +4339,7 @@ __metadata:
     eslint-plugin-react: "npm:^7.37.5"
     eslint-plugin-react-hooks: "npm:^5.2.0"
     farce: "npm:^0.4.5"
-    globals: "npm:^16.4.0"
+    globals: "npm:^17.15.0"
     is-promise: "npm:^4.0.0"
     jsdom: "npm:^26.1.0"
     p-defer: "npm:^4.0.1"
@@ -4667,10 +4667,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:^16.4.0":
-  version: 16.4.0
-  resolution: "globals@npm:16.4.0"
-  checksum: 10c0/a14b447a78b664b42f6d324e8675fcae6fe5e57924fecc1f6328dce08af9b2ca3a3138501e1b1f244a49814a732dc60cfc1aa24e714e0b64ac8bd18910bfac90
+"globals@npm:^17.15.0":
+  version: 17.15.0
+  resolution: "globals@npm:17.15.0"
+  checksum: 10c0/c1999d652518ee87f669ca409cfa136be56eba954a5a88be76c4612bd6aa482746c50a67389904da05e20ca00fe432233989c91fb7724fff3ac26ba4e06eb20e
   languageName: node
   linkType: hard
 
